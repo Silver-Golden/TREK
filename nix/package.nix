@@ -39,7 +39,7 @@ buildNpmPackage {
   nodejs = nodejs_24;
 
   npmDepsFetcherVersion = 2;
-  npmDepsHash = "sha256-REtwWCab7bvRCrVfO6CRz3zaEpArkANkIAZvKgTbrl0=";
+  npmDepsHash = "sha256-dqisG8xT/NaNLEx0k76F94G1VqVYhAI4h1SdGhQrPio=";
   npmRebuildFlags = [ "--ignore-scripts" ];
   nativeBuildInputs = [ autoPatchelfHook makeWrapper ];
   buildInputs = [ stdenv.cc.cc.lib zlib ];
